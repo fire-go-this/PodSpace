@@ -1,0 +1,17 @@
+# Visual Paradigm 临时与锁文件
+*.lck
+*.vpp.lck
+*.lock
+*.vpp.working
+*.vpp.working-journal
+
+# 备份文件
+*.bak_*
+*.vpp.bak_*
+*.vpp~*
+*.vbak
+*.bak
+
+# 偏好数据目录
+.vpprefdata/
+tmp/

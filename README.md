@@ -15,4 +15,4 @@
 | 数据与接口 | `data-and-interfaces` | 数据库设计、API、通信协议 |
 | 测试与质量 | `testing` | 测试计划、测试用例、测试报告 |
 | 部署与维护 | `deployment-and-maintenance` | 部署手册、用户手册、维护文档 |
-| 项目资源 | `assets` | UML 模型、图表、图片、图标及其他项目资源 |
+| 项目资源 | `assets` | UML 模型、图表、图片、图标及其他项目资源（UML图存放于vp项目中） |
